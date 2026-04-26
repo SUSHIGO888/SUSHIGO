@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sushi Restaurant</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:#fff;
+}
+header {
+    text-align:center;
+    padding:60px 20px;
+    background:url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c') center/cover;
+}
+header h1 {
+    font-size:48px;
+    letter-spacing:5px;
+}
+nav {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    background:#000;
+}
+nav a {
+    color:#fff;
+    text-decoration:none;
+}
+section {
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+.menu-item {
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid #333;
+    padding:10px 0;
+}
+.button {
+    display:inline-block;
+    padding:12px 20px;
+    background:#e63946;
+    color:white;
+    text-decoration:none;
+    margin-top:20px;
+}
+footer {
+    text-align:center;
+    padding:20px;
+    background:#000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SUSHI HOUSE</h1>
+    <p>Fresh • Authentic • Japanese</p>
+</header>
+
+<nav>
+    <a href="#menu">Menú</a>
+    <a href="#about">Sobre Nosotros</a>
+    <a href="#contact">Contacto</a>
+</nav>
+
+<section id="menu">
+    <h2>Menú</h2>
+    <div class="menu-item"><span>Salmón Nigiri</span><span>€5</span></div>
+    <div class="menu-item"><span>Atún Maki</span><span>€6</span></div>
+    <div class="menu-item"><span>Tempura Roll</span><span>€8</span></div>
+</section>
+
+<section id="about">
+    <h2>Sobre Nosotros</h2>
+    <p>Auténtico sushi japonés preparado con ingredientes frescos cada día.</p>
+</section>
+
+<section id="contact">
+    <h2>Contacto</h2>
+    <p>📍 Madrid</p>
+    <p>📞 +34 600 000 000</p>
+    <a class="button" href="https://wa.me/34600000000">Reservar por WhatsApp</a>
+</section>
+
+<footer>
+    <p>© 2026 Sushi House</p>
+</footer>
+
+</body>
+</html>
